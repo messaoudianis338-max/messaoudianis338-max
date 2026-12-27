@@ -11,7 +11,8 @@ I build practical Python tools for data processing and workflow automation.
 ## Projects
 
 ### DataTidy
-A Python automation tool for cleaning and processing CSV files.
+
+DataTidy is a Python automation tool that cleans and processes CSV and Excel files. It standardizes data, detects duplicates, handles missing values, and generates structured Excel reports.
 
 - Removes duplicate records.
 - Handles missing values.
